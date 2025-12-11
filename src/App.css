@@ -1,0 +1,156 @@
+
+/* HERO */
+.hero {
+    background-color: burlywood;
+    height: 100vh;
+    position: relative;
+}
+
+/* NAV BAR */
+.hero .navbar-brand 
+{
+    width: 30px;
+}
+
+.hero .nav-brand-container:hover::after {
+
+	-webkit-animation: fade-in-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    animation: fade-in-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+
+    opacity: 1;
+}
+
+.hero .nav-brand-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.hero .nav-brand-container::after
+{
+    content: "Sai Sai Naing Linn Oo";
+    position: absolute; 
+
+    opacity: 0;
+    top: 15%;
+
+    white-space: nowrap;
+    font-weight: bold;
+    color: white;
+
+    -webkit-animation: fade-out-right 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    animation: fade-out-right 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.navbar .container-fluid {
+    padding: 10px 30px;
+}
+
+.hero .nav-link {
+    color: white;
+}
+
+/* HERO h1 */
+.hero h1 {
+    position: absolute;
+    top: 45%;
+    left: 5%;
+
+    font-size: 3em;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: white;
+}
+
+.hero .half p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #333;
+}
+
+/* ABOUT ME */
+.about-me div {
+    padding: 30px;
+}
+
+.about-me {
+    display: flex;
+    align-items: center;
+    height: max-content;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 30px;
+    word-spacing: 5px;
+}
+
+.about-me .left {
+    width: 60%;
+}
+
+.about-me .right {
+    width: 40%;
+}
+
+/* EXPERTISE */
+.expertise div {
+    padding: 30px;
+}
+
+.expertise {
+    display: flex;
+    height: fit-content;
+    background-color: black;
+    color: white;
+}
+
+/* ANIMATION KEYFRAMES */
+
+@-webkit-keyframes fade-in-right {
+  0% {
+    -webkit-transform: translateX(50px);
+            transform: translateX(50px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes fade-in-right {
+  0% {
+    -webkit-transform: translateX(50px);
+            transform: translateX(50px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes fade-out-right {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: translateX(50px);
+            transform: translateX(50px);
+    opacity: 0;
+  }
+}
+@keyframes fade-out-right {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: translateX(50px);
+            transform: translateX(50px);
+    opacity: 0;
+  }
+}
