@@ -1,9 +1,21 @@
+/* MAIN CONTAINER */
+.main-container {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 
 /* HERO */
 .hero {
-    background-color: burlywood;
+    background-color: #deb887;
     height: 100vh;
     position: relative;
+
+    border-radius: 20px;
+    margin: 10px;
+    margin-top: 0px;
 }
 
 /* NAV BAR */
@@ -58,6 +70,7 @@
 
     font-size: 3em;
     font-weight: 800;
+
     text-transform: uppercase;
     color: white;
 }
@@ -65,30 +78,88 @@
 .hero .half p {
     font-size: 1.5rem;
     font-weight: 400;
+
     color: #333;
 }
 
 /* ABOUT ME */
-.about-me div {
-    padding: 30px;
+
+.about-me-foundation-mindset-vision-container div {
+  padding-bottom: 20px;
+}
+
+.about-me-future-vision-container {
+
+}
+
+.about-me-toolkit-container {
+  width: 50%;
+}
+
+.about-me-foundation-mindset-vision-container {
+  width: 50%;
+}
+
+.about-me-intro-container {
+  padding: 100px;
+}
+
+.about-me-intro {
+  font-weight: 1000;
+  font-size: 80px;
+
+  text-transform: uppercase;
+  text-align: center;
+
+  word-spacing: 30px;
+}
+
+.about-me-middle-container {
+  display: flex;
+}
+
+.about-me p {
+  color: #444;
+
+  font-size: 1.25em;
+  font-weight: 500;
+
+  word-spacing: 3px;
+}
+
+.about-me li {
+  color: #444;
+
+  font-size: 1.25em;
+  font-weight: 500;
+
+  word-spacing: 3px;
+}
+
+.about-me h5 {
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 25px;
+  word-spacing: 5px;
 }
 
 .about-me {
-    display: flex;
-    align-items: center;
-    height: max-content;
-    text-transform: uppercase;
-    font-weight: 700;
-    line-height: 30px;
-    word-spacing: 5px;
-}
+  display: flex;
+  flex-direction: column;
 
-.about-me .left {
-    width: 60%;
-}
+  justify-content: center;
+  align-items: center;
 
-.about-me .right {
-    width: 40%;
+  height: max-content;
+  
+  text-wrap: pretty;
+  margin: 10px;
+  padding: 50px;
+  gap: 30px;
+
+  background-color: burlywood;
+  border-radius: 20px;
+  color: white;
 }
 
 /* EXPERTISE */

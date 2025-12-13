@@ -48,27 +48,56 @@ function App() {
       {/* ABOUT 1 */}
       <div className='about-me'>
 
-        {/* LEFT */}
-        <div className='left'>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi natus id voluptatem vel illum reprehenderit, officia blanditiis totam nobis labore!</p>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus, commodi? Aperiam voluptate ipsam facilis ullam dicta quas id vel repellendus.</p>
-          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto cupiditate deleniti modi ut sunt eaque blanditiis, quis natus dolores incidunt.</p>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore explicabo cum debitis nam fugiat adipisci, repudiandae aliquid unde, modi illum quisquam omnis vitae id rem assumenda provident eius molestiae iure.</p>
-        {/* LEFT */}
-        </div>
+          <div className='about-me-intro-container'>
+            {/* INTRODUCTION */}
+            <h4 className='about-me-intro'>methodical and logic-first</h4>
+          </div>
 
-        {/* RIGHT */}
-        <div className='right'>
-          <p>Lorem ipsum dolor sit amet.</p>
-          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, quibusdam!</p>
-          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, quibusdam!</p>
-          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, quibusdam!</p>
-          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, quibusdam!</p>
-          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, quibusdam!</p>
-          <p>Lorem ipsum dolor sit amet.</p>
-        {/* RIGHT */}
-        </div>
+          <div className='about-me-middle-container'>
+              <div className='about-me-toolkit-container'>
+                {/* TOOLKIT */}
+                <h5>My Current Toolkit</h5>
+                <p>I am currently focused on building a solid foundation in modern full-stack development. I am actively learning the following technologies and working on projects to apply my knowledge:</p>
+                <ul>
+                  <li>Backend: JavaSE, NodeJS, ExpressJS, REST API</li>
+                  <li>Frontend: HTML, CSS, JavaScript (Modern JavaScript, ES6), React</li>
+                  <li>Databases: MongoDB, MySQLDB</li>
+                  <li>Tools: Git</li>
+                  <li>Bonus: Japanese</li>
+                </ul>
+              </div>
 
+            <div className='about-me-foundation-mindset-vision-container'>
+              <div className='about-me-foundation-container'>
+                {/* FOUNDATION */}
+                <h5>My Foundation</h5>
+                <p>My formal education includes high school graduation. My current learning path is dedicated to self-guided mastery in software development. I am committed to continuously building my knowledge base and applying theoretical concepts to real-world projects.</p>
+              </div>
+
+              <div className='about-me-mindset-container'>
+                {/* MINDSET */}
+                <h5>The Developer Behind the Code</h5>
+                <p>I approach every challenge and decision with a calm and deliberate mind. I am someone who values logic and structured thinking—I prefer to make the brain think more than to feel emotions. This analytical nature helps me focus on efficient problem-solving and writing clean, reliable code.</p>
+              </div>
+              
+              <div className='about-me-future-vision-container'>
+                {/* FUTURE VISION */}
+                <h5>My Path Forward</h5>
+                <p>I am still on my journey to discover my specific niche within the programming career. For now, my focus is entirely on deepening my understanding of the MERN stack (MongoDB, Express, React, Node.js) and contributing to open-source or personal projects. I am dedicated to turning my learning momentum into real-world software solutions.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div className='about-me-connect-container'>
+            {/* CONNECT */}
+            <h5>Let's Connect</h5>
+            <ul>
+              <li>Location: Myanmar</li>
+              <li>GitHub: <a href="https://github.com/Shun89303">Shun89303</a></li>
+              <li>Telegram: @TripleShun</li>
+            </ul>
+          </div>
+          
       {/* ABOUT 1 */}
       </div>
 
